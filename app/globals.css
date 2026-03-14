@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 10 15 30;
+  --surface: 17 24 39;
+  --surface-muted: 21 31 53;
+  --foreground: 241 245 249;
+  --muted: 148 163 184;
+  --accent-green: 0 229 176;
+  --accent-blue: 0 102 255;
+  --danger: 255 69 96;
+  --warning: 239 159 39;
+  --border: 51 65 85;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground font-sans;
+  background-image:
+    radial-gradient(circle at top left, rgba(0, 102, 255, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(0, 229, 176, 0.14), transparent 28%);
+  min-height: 100vh;
+}
+
+a {
+  @apply text-inherit no-underline;
+}
